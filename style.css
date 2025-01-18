@@ -7,6 +7,68 @@ html,
 body {
   margin: 0;
   padding: 0;
+  min-width: 350px;
 }
 
-/* Add styles here! */
+:root {
+  --primary-green: hsl(160deg, 100%, 30%);
+  --secondary-light-yellow: hsl(45deg, 100%, 50%);
+  --secondary-yellow: hsl(45deg, 100%, 40%);
+
+  --main-black: hsl(0deg, 0%, 0%);
+  --main-dark-dark-grey: hsl(0deg, 0%, 10%);
+  --main-dark-grey: hsl(0deg, 0%, 30%);
+  --main-grey: hsl(0deg, 0%, 40%);
+  --main-light-grey: hsl(0deg, 0%, 60%);
+  --main-white: hsl(0deg, 0%, 100%);
+}
+
+header {
+  border-bottom: 8px solid var(--main-light-grey);
+  h1 {
+    font-size: 2rem;
+    margin-block: 48px;
+  }
+  p {
+    font-size: 1.25rem;
+  }
+}
+
+main {
+  padding-block: 48px;
+  background-color: var(--main-grey);
+  h2 {
+    font-size: 1.5rem;
+  }
+  p {
+    font-size: 1.25rem;
+  }
+}
+
+.intro-chunk {
+  max-width: 455px;
+  padding: 48px 24px;
+  strong {
+    color: var(--primary-green);
+  }
+}
+
+.max-width-wrapper {
+  max-width: 800px;
+  min-width: 350px;
+  margin-inline: auto;
+}
+
+.card {
+  padding: 8px 24px;
+  background-color: var(--main-white);
+  border-bottom: 8px solid var(--main-light-grey);
+}
+
+.indented-heading {
+  margin: 0px 0px 0px -32px;
+  padding: 16px 24px 16px 32px;
+  width: fit-content;
+  background-color: var(--secondary-light-yellow);
+  border-bottom: 8px solid var(--secondary-yellow);
+}
