@@ -10,3 +10,42 @@ body {
 }
 
 /* Add styles here! */
+.max-width-wrapper {
+  max-width: 600px;
+  margin-inline: auto;
+  padding-inline: 24px;
+}
+
+strong {
+  color: hsl(160, 100%, 30%);
+}
+
+.intro-chunk {
+  max-width: 330px;
+  padding-top: 30px;
+}
+
+main {
+  background-color: hsl(0, 0%, 50%);
+  padding-block: 64px;
+  border-top: 8px solid hsl(0, 0%, 60%);
+}
+
+section.max-width-wrapper {
+  padding-inline: 0px;
+}
+
+.card {
+  background-color: white;
+  padding-inline: 24px;
+  padding-block: 12px;
+  border-bottom: 8px solid hsl(0, 0%, 60%);
+}
+
+.indented-heading {
+  background-color: hsl(45, 100%, 50%);
+  padding: 16px 24px;
+  border-bottom: 8px solid hsl(45, 100%, 40%);
+  margin-left: -28px;
+  margin-top: 0px;
+}
