@@ -3,10 +3,118 @@
   font-family: 'Lato', sans-serif;
 }
 
+:root {
+  /*Primary (green)*/
+  --primary: hsl(160deg, 100%, 30%);
+
+  /*Secondary (gold)*/
+  --secondary-lighter: hsl(45deg, 100%, 50%);
+  --secondary-darker: hsl(45deg, 100%, 40%);
+
+  /*Grays*/
+  --black: hsl(0deg, 0%, 0%);
+  --very-dark: hsl(0deg, 0%, 10%);
+  --dark: hsl(0deg, 0%, 30%);
+  --medium: hsl(0deg, 0%, 40%);
+  --light: hsl(0deg, 0%, 60%);
+  --white: hsl(0deg, 0%, 100%);
+
+  /*Scale font*/
+  --font-small: 1rem;
+  --font-medium: 1.25rem;
+  --font-large: 1.50rem;
+  --font-xlarge: 2.0rem;
+  --font-xxlarge: 3.0rem;
+
+  
+  /*Spacing*/
+  --space-8: 8px;
+  --space-16: 16px;
+  --space-24: 24px;
+  --space-32: 32px;
+  --space-48: 48px;
+  --space-64: 64px;
+  --space-72: 72px;
+  --space-80: 80px;
+  --space-96: 96px;
+  --space-128: 128px;
+  
+}
+
 html,
 body {
   margin: 0;
   padding: 0;
+  min-height: 100%;
+
 }
 
-/* Add styles here! */
+h1, h2, p {
+  margin: 0;
+}
+
+p {
+  font-size: var(--font-medium);
+  line-height: 1.5;
+  margin-bottom: var(--font-small);
+}
+
+p:last-child {
+  margin-bottom: 0;
+}
+
+strong {
+  color: var(--primary);
+}
+
+header {
+  background-color: var(--white);
+}
+
+main {
+  border-top: var(--space-8) solid var(--light);
+  background-color: var(--medium);
+  padding-top: var(--space-64);
+  padding-bottom: var(--space-64);
+  
+}
+
+.max-width-wrapper {
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.intro-chunk{
+  padding-left: var(--space-24);
+  padding-right: var(--space-24);
+  margin-top: var(--space-96);
+  margin-bottom: var(--space-64);
+  max-width: 415px;
+}
+
+.title {
+  font-size: var(--font-xlarge);
+  font-weight: 800;
+  line-height: 1.2;
+  margin-bottom: var(--font-xxlarge);
+}
+
+.card {
+  background-color: var(--white);
+  border-bottom: var(--space-8) solid var(--light);
+  padding: var(--space-24);
+  margin-bottom: var(--space-72);
+}
+
+.indented-heading {
+  font-size: var(--font-large);
+  font-weight: 800;
+  line-height: 1.2;
+  background-color: var(--secondary-lighter);
+  width: fit-content;
+  margin-top: calc(-1 * var(--space-16));
+  margin-left: calc(-1 * var(--space-32));
+  margin-bottom: var(--font-medium);
+  padding: var(--space-16) var(--space-32);
+}
