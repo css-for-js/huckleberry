@@ -10,3 +10,53 @@ body {
 }
 
 /* Add styles here! */
+strong {
+  color: hsl(160deg, 100%, 30%);
+}
+
+header {
+  background-color: hsla(0, 0%, 100%, 1);
+  border-bottom: 8px solid hsla(0, 0%, 60%, 1);
+}
+
+body {
+  background-color: hsla(0, 0%, 40%, 1);
+}
+
+.intro-chunk {
+  padding: 96px 24px 64px 24px;
+  margin-bottom: -32px;
+
+  .title {
+    padding-bottom: 24px;
+  }
+
+  p {
+    max-width: 330px;
+  }
+}
+
+.indented-heading {
+  background-color: hsl(45deg, 100%, 50%);
+  width: fit-content;
+  padding: 16px 32px;
+  border-bottom: 8px solid hsl(45deg, 100%, 40%);
+  margin-left: -8px;
+  padding-left: 40px;
+}
+
+.max-width-wrapper {
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 800px;
+}
+
+.card {
+  background-color: hsla(0, 0%, 100%, 1);
+  border-bottom: 8px solid hsla(0, 0%, 60%, 1);
+  margin-top: 72px;
+
+  p {
+    margin: 16px 32px;
+  }
+}
