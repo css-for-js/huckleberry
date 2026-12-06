@@ -1,6 +1,6 @@
 * {
   box-sizing: border-box;
-  font-family: 'Lato', sans-serif;
+  font-family: "Lato", sans-serif;
 }
 
 html,
@@ -9,4 +9,89 @@ body {
   padding: 0;
 }
 
-/* Add styles here! */
+div.max-width-wrapper {
+  border-bottom: 8px solid;
+  border-color: hsl(0, 0%, 60%);
+}
+
+.intro-chunk {
+  display: block;
+  max-width: 800px;
+  background-color: hsl(0, 0%, 100%);
+  padding: 0 24px;
+
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: 96px;
+  margin-bottom: 48px;
+}
+
+.title {
+  margin-top: 0px;
+  margin-bottom: 64px;
+
+  font-size: 2rem;
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.intro-chunk > p {
+  font-size: 1.25rem;
+  font-weight: 400;
+  line-height: 1.5;
+
+  margin: 16px 0;
+
+  max-width: 415px;
+}
+
+p > strong {
+  color: hsl(160, 100%, 30%);
+}
+
+/* ----------------------------------- */
+
+section.max-width-wrapper {
+  background-color: hsl(0, 0%, 30%);
+  padding: 64px 0;
+}
+
+.card {
+  display: block;
+  max-width: 800px;
+  padding: 0 24px;
+  padding-top: 8px;
+  padding-bottom: 24px;
+  background-color: hsl(0, 0%, 100%);
+
+  border-bottom: 8px solid;
+  border-color: hsl(0, 0%, 60%);
+
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.indented-heading {
+  display: block;
+  padding: 16px 32px;
+  background-color: hsl(45, 100%, 50%);
+  width: fit-content;
+  border-bottom: 8px solid;
+  border-color: hsl(45, 100%, 40%);
+  margin-left: -32px;
+}
+
+h2 {
+  font-weight: 800;
+  font-size: 1.5rem;
+  line-height: 1.2;
+  margin: 0;
+}
+
+.card > p {
+  font-weight: 500;
+  font-size: 1.25rem;
+  line-height: 1.5;
+  margin: 0;
+  margin-top: 16px;
+}
